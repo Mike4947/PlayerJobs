@@ -1,0 +1,52 @@
+# PlayerJobs configuration
+
+# Jobs available and their settings
+jobs:
+  mining:
+    display-name: "Mining"
+    xp-per-action:
+      STONE: 1
+      COAL_ORE: 3
+      IRON_ORE: 6
+      GOLD_ORE: 8
+      DIAMOND_ORE: 20
+    base-xp-to-level: 100
+    xp-level-multiplier: 1.5
+    reward-per-level: 50.0
+
+  woodcutting:
+    display-name: "Woodcutting"
+    xp-per-action:
+      OAK_LOG: 2
+      SPRUCE_LOG: 2
+      BIRCH_LOG: 2
+    base-xp-to-level: 80
+    xp-level-multiplier: 1.4
+    reward-per-level: 30.0
+
+  fishing:
+    display-name: "Fishing"
+    xp-per-action:
+      FISHING_FISH: 5    # placeholder key; we handle fish events separately
+    base-xp-to-level: 50
+    xp-level-multiplier: 1.3
+    reward-per-level: 20.0
+
+  farming:
+    display-name: "Farming"
+    xp-per-action:
+      WHEAT: 1
+      POTATOES: 1
+      CARROTS: 1
+      BEETROOTS: 1
+    base-xp-to-level: 60
+    xp-level-multiplier: 1.35
+    reward-per-level: 25.0
+
+# Whether to show big title on level up
+levelup-show-title: true
+levelup-title: "&aLevel Up!"
+levelup-subtitle: "&eYou reached %job% level %level% and received $%reward%"
+
+# Storage file name
+storage-file: players.yml
